@@ -1,0 +1,12 @@
+# ViaPlugin configuration
+# language: zh (Simplified Chinese) or en (English)
+language: zh
+agent:
+  enabled: true
+  cache: true
+  cache-max-mb: 256
+  # Enables class-name strings and verified constant member / MethodHandles lookups.
+  rewrite-reflective-class-names: true
+  log-changes: false
+plugins:
+  disabled: []

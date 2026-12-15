@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a reproducible defect in ViaPlugin/ViaDev/ViaMapping (Alpha)
+title: "[Bug]: "
+labels: ["bug", "alpha"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the Alpha. **Do not report security vulnerabilities here** — see SECURITY.md.
+        Remove personal paths, usernames, player data, server addresses/IPs, tokens, logs containing private data, and third-party plugin JARs. Do not attach Paper server jars.
+        Do not report production incidents as a bug without noting that Alpha is not production-ready.
+  - type: input
+    id: version
+    attributes:
+      label: ViaPlugin version / commit
+      description: e.g. 0.1.0-alpha.1 (include artifact SHA-256 if available)
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - ViaPlugin runtime / agent
+        - ViaPlugin plugin commands
+        - ViaPlugin offline CLI
+        - ViaDev
+        - ViaMapping
+        - Mapping data vpm-3
+        - Build / release / packaging
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Java version, Paper build (only 26.1.2 build 74 is supported), ViaPlugin installation mode (agent, external mappings)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Minimal steps or a synthetic/minimal plugin description. Do not upload third-party plugin JARs unless their license allows it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized evidence
+      description: Include redacted logs, issue codes (e.g. UNSUPPORTED / AMBIGUOUS_MAPPING), and exact commands. Remove paths/usernames/addresses/player data.
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Tests or evidence already checked
+      description: Commands run and exact results; distinguish PASS, FAIL and SKIPPED; do not claim untested behavior.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed personal data, credentials, private server addresses and private logs.
+          required: true
+        - label: I did not attach Paper server jars or unlicensed third-party plugin JARs.
+          required: true
+        - label: I understand this is an experimental Alpha and not a production support channel.
+          required: true

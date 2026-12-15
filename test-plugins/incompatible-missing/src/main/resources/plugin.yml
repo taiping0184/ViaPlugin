@@ -1,0 +1,6 @@
+name: ViaProbeIncompatibleMissing
+version: '1.0.0'
+main: viaprobe.incompatible.IncompatibleMissingPlugin
+api-version: '1.21'
+description: ViaPlugin fixture - 1.21.11 plugin referencing a real NMS class removed/renamed in 26.1.2
+authors: [ViaPlugin Fixtures]

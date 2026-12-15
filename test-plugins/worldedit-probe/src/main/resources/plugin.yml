@@ -1,0 +1,6 @@
+name: ViaProbeWorldEdit
+version: 1.0.0
+main: viaprobe.worldedit.WorldEditProbePlugin
+api-version: '1.21.4'
+depend: [WorldEdit]
+description: Functional WorldEdit API probe for ViaPlugin integration tests

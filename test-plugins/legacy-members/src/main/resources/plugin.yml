@@ -1,0 +1,4 @@
+name: ViaProbeLegacyMembers
+version: '1.0'
+main: viaprobe.members.LegacyMembersPlugin
+api-version: '1.21'

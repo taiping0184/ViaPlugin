@@ -1,0 +1,6 @@
+name: ViaProbeLegacyReflection
+version: '1.0.0'
+main: viaprobe.reflection.LegacyReflectionPlugin
+api-version: '1.21'
+description: ViaPlugin fixture - legacy 1.21.11 plugin using reflective NMS class-name strings only
+authors: [ViaPlugin Fixtures]

@@ -1,0 +1,50 @@
+name: Feature request
+description: Suggest an improvement or a new compatibility capability
+title: "[Feature]: "
+labels: ["enhancement", "alpha"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the concrete use case and evidence. ViaPlugin is an Alpha and intentionally does not guess mappings, spoof server versions, replace registries with unverified semantics, or accept EULA automatically.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: If relevant, describe mapping/source evidence, expected target symbol validity, and whether a local declarative patch could solve it.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Runtime mapping / ViaNMS
+        - Reflection / MethodHandles
+        - ViaScanner / diagnostics
+        - ViaDev
+        - ViaMapping / coverage / verification
+        - Build / release / documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Compatibility evidence or references
+      description: Do not paste copyrighted source code or attach unlicensed plugin binaries. Summarize observed behavior and cite public URLs if relevant.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I understand Alpha features are experimental and compatibility is not guaranteed.
+          required: true
+        - label: This request does not require bypassing EULA, access checks, licensing/DRM, or spoofing server/registry behavior.
+          required: true

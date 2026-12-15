@@ -1,0 +1,6 @@
+name: ViaProbeLegacyApi
+version: '1.0.0'
+main: viaprobe.legacyapi.LegacyApiPlugin
+api-version: '1.21'
+description: ViaPlugin fixture - API-only 1.21.11 plugin with api-version 1.21 and no NMS references
+authors: [ViaPlugin Fixtures]

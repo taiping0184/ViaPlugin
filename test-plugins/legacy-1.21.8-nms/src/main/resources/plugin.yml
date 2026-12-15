@@ -1,0 +1,6 @@
+name: ViaProbeLegacy1218
+version: '1.0.0'
+main: viaprobe.legacy1218.Legacy1218NmsPlugin
+api-version: '1.21'
+description: ViaPlugin fixture - 1.21.8 NMS/CraftBukkit plugin reobfuscated to Spigot names (CraftBukkit v1_21_R5)
+authors: [ViaPlugin Fixtures]

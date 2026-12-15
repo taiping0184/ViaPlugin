@@ -1,0 +1,4 @@
+blank_issues_enabled: true
+# Security reports should use GitHub private vulnerability reporting once enabled
+# for the official repository (see SECURITY.md). Do not put exploit details in
+# public issues or paste secrets/private logs.

@@ -1,0 +1,6 @@
+name: ViaProbeModernBaseline
+version: '1.0.0'
+main: viaprobe.modern.ModernBaselinePlugin
+api-version: '26.1'
+description: ViaPlugin fixture - already compatible plugin compiled against Paper 26.1.2 public Bukkit API only
+authors: [ViaPlugin Fixtures]

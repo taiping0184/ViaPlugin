@@ -1,0 +1,3 @@
+# Keep the mapping generator's SHA-256 stable on Windows checkouts.
+src/main/resources/mappings/metadata.json text eol=lf
+src/main/resources/mappings/conflicts.json text eol=lf

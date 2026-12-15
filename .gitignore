@@ -1,0 +1,15 @@
+.gradle/
+build/
+.cache/
+out/
+.idea/
+*.iml
+*.log
+*.tmp
+
+# Runtime/test scratch (never commit downloaded servers, worlds or staged reports)
+test-fixtures/servers/
+test-fixtures/work/
+test-fixtures/downloads/
+test-fixtures/build/
+test-plugins/**/build/

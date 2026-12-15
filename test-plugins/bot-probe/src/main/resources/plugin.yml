@@ -1,0 +1,13 @@
+name: ViaProbeBot
+version: 1.0.0
+main: viaprobe.bot.BotProbePlugin
+api-version: '26.1'
+description: Robot end-to-end probe plugin (observes real bot actions)
+commands:
+  botprobe:
+    description: Bot E2E probe command
+    usage: /botprobe <give|remember|ping>
+    permission: botprobe.use
+permissions:
+  botprobe.use:
+    default: true

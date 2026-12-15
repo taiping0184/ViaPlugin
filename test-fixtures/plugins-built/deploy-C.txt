@@ -1,0 +1,8 @@
+modern-baseline.jar
+legacy-1.21.11-nms.jar
+legacy-1.21.10-nms.jar
+legacy-1.21.9-nms.jar
+legacy-1.21.8-nms.jar
+legacy-reflection.jar
+incompatible-missing.jar
+legacy-api.jar

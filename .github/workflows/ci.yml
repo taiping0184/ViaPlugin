@@ -1,0 +1,100 @@
+name: ViaPlugin CI
+
+# Prepared for the public Alpha 0.1.0-alpha.1 repository.
+# Status: NOT yet executed on GitHub-hosted runners as of 2026-12-15; the maintainer
+# must run it in an authorized GitHub environment before publishing (RELEASE_BLOCKERS B6).
+#
+# The workflow deliberately does NOT run real Paper servers, third-party plugin samples
+# or E2E bots: those need operator-provided Paper resources, locally obtained (non-
+# redistributed) third-party JARs, Node/mineflayer, and operator EULA acceptance in an
+# isolated test directory. CI never creates or accepts an EULA on anyone's behalf.
+# The public repository includes project-owned test fixture JARs so bytecode/agent tests
+# are reproducible; third-party plugin JARs are excluded.
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: ${{ matrix.os }} / Java 25
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ ubuntu-latest, windows-latest ]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 25 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: gradle
+
+      - name: Build, test, verify and assemble release layout
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then J=./gradlew.bat; else J=./gradlew; fi
+          $J --no-daemon --console=plain clean build test verifyBytecode agentTest benchmark release
+
+      - name: Validate installer manifest against mapped data
+        shell: bash
+        run: |
+          java -jar build/release/ViaMapping.jar manifest \
+            --pack build/release/mapping-data \
+            --validate build/release/installer-manifest-26.1.2.json
+
+      - name: Verify release checksums (non-Windows)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          cd build/release
+          sha256sum -c SHA256SUMS.txt
+
+      - name: Upload code artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ViaPlugin-jars-${{ matrix.os }}
+          path: |
+            build/libs/ViaPlugin*.jar
+            build/libs/ViaDev.jar
+            build/libs/ViaMapping.jar
+          if-no-files-found: error
+
+      - name: Upload release layout (Apache-2.0 code + separate GPL-3.0 data pack)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ViaPlugin-release-${{ matrix.os }}
+          path: build/release/**
+          if-no-files-found: error
+
+      - name: Upload test reports and summaries
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ matrix.os }}
+          path: |
+            build/test-results/
+            build/reports/tests/
+          if-no-files-found: warn
+
+  # Optional real-server jobs are intentionally omitted. To run them manually in a
+  # maintainer-controlled, EULA-authorized isolated environment:
+  #   gradlew integrationTest -PviaGroup=ALL
+  #   gradlew thirdPartyTest -PtpGroup=TA|TB|TC   (requires locally supplied samples)
+  #   gradlew e2eTest                              (requires Node/mineflayer)
+  # ViaDev real version diff needs locally cached Paper bootstraps and is not run here;
+  # local docs explain how to fetch them with ViaMapping (opt-in, checksum-verified).

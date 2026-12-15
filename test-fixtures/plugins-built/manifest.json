@@ -1,0 +1,702 @@
+{
+    "schemaVersion":  1,
+    "generator":  "ViaPlugin test fixtures build script",
+    "buildScript":  "scripts/build-test-plugins.ps1",
+    "reobfTool":  "tools/fixtures/ReobfTool.java",
+    "builtAtUtc":  "2026-12-15T08:20:16Z",
+    "jdk":  {
+                "home":  "../tools/jdk-25.0.5+8",
+                "javac":  "javac 25.0.5",
+                "java":  "openjdk version \"25.0.5\" 2026-10-20 LTS"
+            },
+    "serverNote":  "Jars were compiled and reobfuscated only. No Paper/Minecraft server was launched and no EULA was accepted.",
+    "dependencies":  [
+                         {
+                             "artifact":  "org.ow2.asm:asm-9.9.1.jar",
+                             "version":  "9.9.1",
+                             "path":  ".cache/deps/asm-9.9.1.jar",
+                             "sha256":  "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd"
+                         },
+                         {
+                             "artifact":  "org.ow2.asm:asm-commons-9.9.1.jar",
+                             "version":  "9.9.1",
+                             "path":  ".cache/deps/asm-commons-9.9.1.jar",
+                             "sha256":  "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88"
+                         },
+                         {
+                             "artifact":  "org.ow2.asm:asm-tree-9.9.1.jar",
+                             "version":  "9.9.1",
+                             "path":  ".cache/deps/asm-tree-9.9.1.jar",
+                             "sha256":  "0f3555096b720b820bbacab0b515589bee0200bee099bda14c561738ae837ba1"
+                         },
+                         {
+                             "artifact":  "org.ow2.asm:asm-util-9.9.1.jar",
+                             "version":  "9.9.1",
+                             "path":  ".cache/deps/asm-util-9.9.1.jar",
+                             "sha256":  "c5ebbbeaf68126af094b42fa4800f59bc4413abd02d95b9aefad722cd257e207"
+                         },
+                         {
+                             "artifact":  "org.ow2.asm:asm-analysis-9.9.1.jar",
+                             "version":  "9.9.1",
+                             "path":  ".cache/deps/asm-analysis-9.9.1.jar",
+                             "sha256":  "6260bffc8ec008dd1b713702c7994e2c94d188a3da5bef9e87278a16df6a7522"
+                         }
+                     ],
+    "deployment":  {
+                       "A":  {
+                                 "server":  "Paper 1.21.11",
+                                 "viaPlugin":  false,
+                                 "jars":  [
+                                              "legacy-1.21.11-nms.jar",
+                                              "legacy-reflection.jar",
+                                              "incompatible-missing.jar",
+                                              "legacy-api.jar"
+                                          ]
+                             },
+                       "B":  {
+                                 "server":  "Paper 26.1.2",
+                                 "viaPlugin":  false,
+                                 "jars":  [
+                                              "modern-baseline.jar",
+                                              "legacy-1.21.11-nms.jar",
+                                              "legacy-1.21.10-nms.jar",
+                                              "legacy-1.21.9-nms.jar",
+                                              "legacy-1.21.8-nms.jar",
+                                              "legacy-reflection.jar",
+                                              "incompatible-missing.jar",
+                                              "legacy-api.jar"
+                                          ]
+                             },
+                       "C":  {
+                                 "server":  "Paper 26.1.2",
+                                 "viaPlugin":  true,
+                                 "jars":  [
+                                              "modern-baseline.jar",
+                                              "legacy-1.21.11-nms.jar",
+                                              "legacy-1.21.10-nms.jar",
+                                              "legacy-1.21.9-nms.jar",
+                                              "legacy-1.21.8-nms.jar",
+                                              "legacy-reflection.jar",
+                                              "incompatible-missing.jar",
+                                              "legacy-api.jar"
+                                          ]
+                             }
+                   },
+    "plugins":  [
+                    {
+                        "name":  "modern-baseline",
+                        "pluginName":  "ViaProbeModernBaseline",
+                        "jar":  "test-fixtures/plugins-built/modern-baseline.jar",
+                        "sha256":  "c80978e7a1b73bc7016406abdb9305c3792b5b4fb19d1d25453b0ce6bfbd85c8",
+                        "sizeBytes":  2842,
+                        "mainClass":  "viaprobe.modern.ModernBaselinePlugin",
+                        "pluginApiVersion":  "26.1",
+                        "marker":  "[VIAPLUGIN-PROBE] modern-baseline=ok",
+                        "compileRelease":  25,
+                        "bytecodeMajorVersion":  69,
+                        "sourceServerVersion":  "26.1.2",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-26.1.2/versions/26.1.2/paper-26.1.2.jar",
+                                                "sha256":  "bfdb3db598e2d9b066f65e7e1a3be1acc8b11b3fa38360593375e8dd1d060dac"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/io/papermc/paper/paper-api/26.1.2.build.74-stable/paper-api-26.1.2.build.74-stable.jar",
+                                                 "sha256":  "66d38ebfcc4fde9241d925f5cf78b68cf39d93ecb9c99c263961ba7485a3c3bf"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+                                                 "sha256":  "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+                                                 "sha256":  "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-26.1.2/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  false,
+                        "reobfMapping":  null,
+                        "classes":  [
+                                        "viaprobe/modern/ModernBaselinePlugin.class",
+                                        "viaprobe/modern/ModernProbeListener.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/plugin/java/JavaPlugin",
+                                             "org/bukkit/Bukkit.getBukkitVersion:()Ljava/lang/String;"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "net/minecraft/",
+                                                    "net.minecraft.",
+                                                    "org/bukkit/craftbukkit",
+                                                    "v1_21_R",
+                                                    "NBTTagCompound",
+                                                    "MinecraftServer",
+                                                    "InventoryClickType"
+                                                ],
+                        "nativeBehavior":  "Paper 26.1.2: loads and logs ok marker (control plugin, Java 25 classfiles).",
+                        "viaPluginExpectation":  "COMPATIBLE/UNCHANGED: must not be modified or copied to transformed output; jar bytes/SHA-256 stay identical."
+                    },
+                    {
+                        "name":  "legacy-1.21.11-nms",
+                        "pluginName":  "ViaProbeLegacy12111",
+                        "jar":  "test-fixtures/plugins-built/legacy-1.21.11-nms.jar",
+                        "sha256":  "e6a3a4d037af7377ee79cefd38215b07053695177dbde207748ee1e19c5001ab",
+                        "sizeBytes":  2642,
+                        "mainClass":  "viaprobe.legacy12111.Legacy12111NmsPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-1.21.11-nms=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.11",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.11/versions/1.21.11/paper-1.21.11.jar",
+                                                "sha256":  "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/io/papermc/paper/paper-api/1.21.11-R0.1-SNAPSHOT/paper-api-1.21.11-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "c577b181c11a8674310e56c92a91e31c010b7f04c9bd10b91c3be18374401070"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+                                                 "sha256":  "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+                                                 "sha256":  "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.11/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+                                             "summary":  "ReobfTool: legacy-1.21.11-nms.dev.jar -\u003e legacy-1.21.11-nms.jar mappedClasses=7732 mappedMethodKeys=48886 mappedFieldKeys=31939 classesRemapped=1 classRefsChanged=15 methodRefsChanged=16 fieldRefsChanged=1 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/legacy12111/Legacy12111NmsPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/craftbukkit/v1_21_R7/CraftServer",
+                                             "org/bukkit/craftbukkit/v1_21_R7/CraftServer.getServer:()Lnet/minecraft/server/dedicated/DedicatedServer;",
+                                             "net/minecraft/server/MinecraftServer.am:()I",
+                                             "net/minecraft/server/MinecraftServer.R:()I",
+                                             "net/minecraft/nbt/NBTTagCompound",
+                                             "net/minecraft/nbt/NBTTagCompound.\"\u003cinit\u003e\":()V",
+                                             "net/minecraft/nbt/NBTTagCompound.a:(Ljava/lang/String;Ljava/lang/String;)V",
+                                             "net/minecraft/nbt/NBTTagCompound.a:(Ljava/lang/String;I)V",
+                                             "net/minecraft/nbt/NBTTagCompound.i:(Ljava/lang/String;)Ljava/util/Optional;",
+                                             "net/minecraft/nbt/NBTTagCompound.e:(Ljava/lang/String;)Ljava/util/Optional;",
+                                             "net/minecraft/nbt/NBTTagCompound.i:()I",
+                                             "net/minecraft/world/item/ItemStack.\"\u003cinit\u003e\":(Lnet/minecraft/world/level/IMaterial;I)V",
+                                             "net/minecraft/world/item/Items.b:Lnet/minecraft/world/item/Item;",
+                                             "net/minecraft/world/item/ItemStack.N:()I",
+                                             "net/minecraft/world/item/ItemStack.f:()Z",
+                                             "net/minecraft/world/item/ItemStack.e:(I)V",
+                                             "net/minecraft/server/level/EntityPlayer"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "org/bukkit/craftbukkit/CraftServer",
+                                                    "net/minecraft/nbt/CompoundTag",
+                                                    "net/minecraft/server/level/ServerPlayer",
+                                                    "net/minecraft/world/inventory/ClickType",
+                                                    "net/minecraft/world/item/Items.STONE"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.11: loads through the server runtime plugin remapper and logs ok marker; unremapped 26.1.2 fails linkage (NoClassDefFoundError v1_21_R7/CraftServer or NBTTagCompound) and logs =fail.",
+                        "viaPluginExpectation":  "ViaPlugin remaps 1.21.11 Spigot names to 26.1.2 Mojang names and enables the plugin; logs ok marker."
+                    },
+                    {
+                        "name":  "legacy-1.21.8-nms",
+                        "pluginName":  "ViaProbeLegacy1218",
+                        "jar":  "test-fixtures/plugins-built/legacy-1.21.8-nms.jar",
+                        "sha256":  "70911c210bac9d8de4519d05ecdc462802b87b8f82b98a568124ca59ed075159",
+                        "sizeBytes":  2633,
+                        "mainClass":  "viaprobe.legacy1218.Legacy1218NmsPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-1.21.8-nms=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.8",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.8/versions/1.21.8/paper-1.21.8.jar",
+                                                "sha256":  "c64fb7dbc95cd15aa0b7460a5b1e117eef5ee91c4e6fa7a8f1fe6487b6c31507"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/io/papermc/paper/paper-api/1.21.8-R0.1-SNAPSHOT/paper-api-1.21.8-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "aab18363ca5a1aaadd4e2716ee0de50bc26f352901af962177d86484baff7478"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/net/kyori/adventure-api/4.24.0/adventure-api-4.24.0.jar",
+                                                 "sha256":  "d8c1d66db0fbaf084e8179b3f2541d9ff64402a7881070a71e8b3c26c26d384e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/net/kyori/adventure-key/4.24.0/adventure-key-4.24.0.jar",
+                                                 "sha256":  "d4f21f4281e89dab345a9004567668794819f9cc483eaff8bfd64c57494a9150"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.8/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.8/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "1c1c48c2f6e8e7ab9b8ca0bc4e4644a76a1fe48ec57629e2bbd57f8eb38760f1",
+                                             "summary":  "ReobfTool: legacy-1.21.8-nms.dev.jar -\u003e legacy-1.21.8-nms.jar mappedClasses=7332 mappedMethodKeys=46221 mappedFieldKeys=30182 classesRemapped=1 classRefsChanged=15 methodRefsChanged=16 fieldRefsChanged=1 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/legacy1218/Legacy1218NmsPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/craftbukkit/v1_21_R5/CraftServer",
+                                             "org/bukkit/craftbukkit/v1_21_R5/CraftServer.getServer:()Lnet/minecraft/server/dedicated/DedicatedServer;",
+                                             "net/minecraft/server/MinecraftServer.ak:()I",
+                                             "net/minecraft/server/MinecraftServer.N:()I",
+                                             "net/minecraft/nbt/NBTTagCompound",
+                                             "net/minecraft/nbt/NBTTagCompound.\"\u003cinit\u003e\":()V",
+                                             "net/minecraft/nbt/NBTTagCompound.a:(Ljava/lang/String;Ljava/lang/String;)V",
+                                             "net/minecraft/nbt/NBTTagCompound.a:(Ljava/lang/String;I)V",
+                                             "net/minecraft/nbt/NBTTagCompound.i:(Ljava/lang/String;)Ljava/util/Optional;",
+                                             "net/minecraft/nbt/NBTTagCompound.e:(Ljava/lang/String;)Ljava/util/Optional;",
+                                             "net/minecraft/nbt/NBTTagCompound.i:()I",
+                                             "net/minecraft/world/item/ItemStack.\"\u003cinit\u003e\":(Lnet/minecraft/world/level/IMaterial;I)V",
+                                             "net/minecraft/world/item/Items.b:Lnet/minecraft/world/item/Item;",
+                                             "net/minecraft/world/item/ItemStack.M:()I",
+                                             "net/minecraft/world/item/ItemStack.f:()Z",
+                                             "net/minecraft/world/item/ItemStack.e:(I)V",
+                                             "net/minecraft/server/level/EntityPlayer"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "org/bukkit/craftbukkit/CraftServer",
+                                                    "net/minecraft/nbt/CompoundTag",
+                                                    "net/minecraft/server/level/ServerPlayer",
+                                                    "net/minecraft/world/inventory/ClickType",
+                                                    "v1_21_R7",
+                                                    "net/minecraft/server/MinecraftServer.am:()I",
+                                                    "net/minecraft/server/MinecraftServer.R:()I",
+                                                    "net/minecraft/world/item/ItemStack.N:()I",
+                                                    "net/minecraft/world/item/Items.STONE"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.8: loads through the server runtime plugin remapper and logs ok marker; 1.21.8 Spigot names (v1_21_R5, MinecraftServer.ak, ItemStack.M) differ from 1.21.11.",
+                        "viaPluginExpectation":  "ViaPlugin selects the 1.21.8 mapping (not 1.21.11) and enables the plugin; logs ok marker."
+                    },
+                    {
+                        "name":  "legacy-1.21.9-nms",
+                        "pluginName":  "ViaProbeLegacy1219",
+                        "jar":  "test-fixtures/plugins-built/legacy-1.21.9-nms.jar",
+                        "sha256":  "46de58220982f61e305c6838c778e53692e8a2b94df4a8979e998a5552e975e8",
+                        "sizeBytes":  2636,
+                        "mainClass":  "viaprobe.legacy1219.Legacy1219NmsPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-1.21.9-nms=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.9",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.9/versions/1.21.9/paper-1.21.9.jar",
+                                                "sha256":  "6c78b633ba0bed3bac5504c41f50aeb1a78ee138f2e5e9b5985b08eda0cbeeff"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/io/papermc/paper/paper-api/1.21.9-R0.1-SNAPSHOT/paper-api-1.21.9-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "f6ff3c6d249d7123ea0fa9f61e95f786c03c6e1e34f33f83aaf04aba8c78f4c0"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/net/kyori/adventure-api/4.25.0-SNAPSHOT/adventure-api-4.25.0-SNAPSHOT.jar",
+                                                 "sha256":  "0793928ffbc0d132e383e2af3d672af6ea84e35870319a7421b360aa1d8c858b"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/net/kyori/adventure-key/4.25.0-SNAPSHOT/adventure-key-4.25.0-SNAPSHOT.jar",
+                                                 "sha256":  "c44c4b72b6127748bff00f89ac535936316a00572d8285b87a86ed5f1b79bdd9"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.9/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.9/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "b356c8e85db159185ef9d3b05267c4ed45278b3e77f2c9625b34a734e7b3a004",
+                                             "summary":  "ReobfTool: legacy-1.21.9-nms.dev.jar -\u003e legacy-1.21.9-nms.jar mappedClasses=7555 mappedMethodKeys=47800 mappedFieldKeys=31113 classesRemapped=1 classRefsChanged=15 methodRefsChanged=16 fieldRefsChanged=1 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/legacy1219/Legacy1219NmsPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/craftbukkit/v1_21_R6/CraftServer",
+                                             "org/bukkit/craftbukkit/v1_21_R6/CraftServer.getServer:()Lnet/minecraft/server/dedicated/DedicatedServer;",
+                                             "net/minecraft/server/MinecraftServer",
+                                             "net/minecraft/nbt/NBTTagCompound",
+                                             "net/minecraft/world/item/ItemStack",
+                                             "net/minecraft/server/level/EntityPlayer"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "org/bukkit/craftbukkit/CraftServer",
+                                                    "v1_21_R5",
+                                                    "v1_21_R7",
+                                                    "net/minecraft/nbt/CompoundTag",
+                                                    "net/minecraft/server/level/ServerPlayer"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.9: loads through the server runtime plugin remapper and logs ok marker; 1.21.9 Spigot names use CraftBukkit v1_21_R6.",
+                        "viaPluginExpectation":  "ViaPlugin resolves the R6 token across 1.21.9/1.21.10 mappings (agreement required), remaps to 26.1.2 Mojang names and logs ok marker."
+                    },
+                    {
+                        "name":  "legacy-1.21.10-nms",
+                        "pluginName":  "ViaProbeLegacy12110",
+                        "jar":  "test-fixtures/plugins-built/legacy-1.21.10-nms.jar",
+                        "sha256":  "d315005c5255efa07c1782fb2f7430ad349a101b24b52315321c48471cb04d6a",
+                        "sizeBytes":  2642,
+                        "mainClass":  "viaprobe.legacy12110.Legacy12110NmsPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-1.21.10-nms=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.10",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.10/versions/1.21.10/paper-1.21.10.jar",
+                                                "sha256":  "8163aae3da901af7c4bf910cd8f27f5b28f02f2a7a572122f70f34c941f09cea"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/io/papermc/paper/paper-api/1.21.10-R0.1-SNAPSHOT/paper-api-1.21.10-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "fec4c4ad2784df735e5f9399545a20aa792f775dca718b49c59156ee7b35ef1c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/net/kyori/adventure-api/4.25.0/adventure-api-4.25.0.jar",
+                                                 "sha256":  "8e281bf1357ff91af9783a6c24276b483d8154a7b3cab5b04e909e6bf5e72c9d"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/net/kyori/adventure-key/4.25.0/adventure-key-4.25.0.jar",
+                                                 "sha256":  "cec8f0abf642df0e627bf5a9fff6f17cbb620ea6fe05f2162b96cad1564d8857"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.10/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.10/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "dd77cbbc155d5abe33b4ad3af9dbe78d093fe3bf3c7e034bcecc4719f2a133b4",
+                                             "summary":  "ReobfTool: legacy-1.21.10-nms.dev.jar -\u003e legacy-1.21.10-nms.jar mappedClasses=7555 mappedMethodKeys=47801 mappedFieldKeys=31118 classesRemapped=1 classRefsChanged=15 methodRefsChanged=16 fieldRefsChanged=1 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/legacy12110/Legacy12110NmsPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/craftbukkit/v1_21_R6/CraftServer",
+                                             "org/bukkit/craftbukkit/v1_21_R6/CraftServer.getServer:()Lnet/minecraft/server/dedicated/DedicatedServer;",
+                                             "net/minecraft/server/MinecraftServer",
+                                             "net/minecraft/nbt/NBTTagCompound",
+                                             "net/minecraft/world/item/ItemStack",
+                                             "net/minecraft/server/level/EntityPlayer"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "org/bukkit/craftbukkit/CraftServer",
+                                                    "v1_21_R5",
+                                                    "v1_21_R7",
+                                                    "net/minecraft/nbt/CompoundTag",
+                                                    "net/minecraft/server/level/ServerPlayer"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.10: loads through the server runtime plugin remapper and logs ok marker; 1.21.10 Spigot names use CraftBukkit v1_21_R6.",
+                        "viaPluginExpectation":  "ViaPlugin resolves the R6 token across 1.21.9/1.21.10 mappings (agreement required), remaps to 26.1.2 Mojang names and logs ok marker."
+                    },
+                    {
+                        "name":  "legacy-reflection",
+                        "pluginName":  "ViaProbeLegacyReflection",
+                        "jar":  "test-fixtures/plugins-built/legacy-reflection.jar",
+                        "sha256":  "19cee6aa4a39f3e8caccd51c8db3c836c5166234d249bda46483152074e1c3d3",
+                        "sizeBytes":  1819,
+                        "mainClass":  "viaprobe.reflection.LegacyReflectionPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-reflection=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.11",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.11/versions/1.21.11/paper-1.21.11.jar",
+                                                "sha256":  "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/io/papermc/paper/paper-api/1.21.11-R0.1-SNAPSHOT/paper-api-1.21.11-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "c577b181c11a8674310e56c92a91e31c010b7f04c9bd10b91c3be18374401070"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+                                                 "sha256":  "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+                                                 "sha256":  "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.11/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+                                             "summary":  "ReobfTool: legacy-reflection.dev.jar -\u003e legacy-reflection.jar mappedClasses=7732 mappedMethodKeys=48886 mappedFieldKeys=31939 classesRemapped=1 classRefsChanged=0 methodRefsChanged=0 fieldRefsChanged=0 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/reflection/LegacyReflectionPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "net.minecraft.nbt.NBTTagCompound",
+                                             "java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;",
+                                             "java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "net/minecraft/",
+                                                    "org/bukkit/craftbukkit",
+                                                    "NBTTagCompound.a",
+                                                    "NBTTagCompound.i",
+                                                    "NBTTagCompound.e"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.11: its runtime reflection remapper rewrites the legacy class-name string and the plugin logs ok marker; unremapped 26.1.2 throws ClassNotFoundException (Class.forName(\"net.minecraft.nbt.NBTTagCompound\")) and logs =fail.",
+                        "viaPluginExpectation":  "ViaReflection rewrites the statically-known legacy class-name string to net.minecraft.nbt.CompoundTag (constructor + toString are identity names) and the plugin logs ok marker. If reflection class-name rewriting is not implemented, this fixture is expected to fail with ClassNotFoundException."
+                    },
+                    {
+                        "name":  "incompatible-missing",
+                        "pluginName":  "ViaProbeIncompatibleMissing",
+                        "jar":  "test-fixtures/plugins-built/incompatible-missing.jar",
+                        "sha256":  "bb8f3b01b64fcabbb7262c17b6d6d5ba4e39da035a33d0dad5a5e210317e8735",
+                        "sizeBytes":  1365,
+                        "mainClass":  "viaprobe.incompatible.IncompatibleMissingPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] incompatible-missing=unexpectedly-ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.11",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.11/versions/1.21.11/paper-1.21.11.jar",
+                                                "sha256":  "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/io/papermc/paper/paper-api/1.21.11-R0.1-SNAPSHOT/paper-api-1.21.11-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "c577b181c11a8674310e56c92a91e31c010b7f04c9bd10b91c3be18374401070"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+                                                 "sha256":  "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+                                                 "sha256":  "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.11/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+                                             "summary":  "ReobfTool: incompatible-missing.dev.jar -\u003e incompatible-missing.jar mappedClasses=7732 mappedMethodKeys=48886 mappedFieldKeys=31939 classesRemapped=1 classRefsChanged=3 methodRefsChanged=1 fieldRefsChanged=1 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/incompatible/IncompatibleMissingPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "net/minecraft/world/inventory/InventoryClickType",
+                                             "net/minecraft/world/inventory/InventoryClickType.a:Lnet/minecraft/world/inventory/InventoryClickType;",
+                                             "net/minecraft/world/inventory/InventoryClickType.a:()I",
+                                             "getstatic",
+                                             "invokevirtual"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "net/minecraft/world/inventory/ClickType"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.11: links against InventoryClickType and logs the unexpectedly-ok marker (fixture validity check). Unremapped Paper 26.1.2: fails linkage (NoClassDefFoundError net/minecraft/world/inventory/InventoryClickType); marker absent.",
+                        "viaPluginExpectation":  "UNSUPPORTED: net.minecraft.world.inventory.ClickType / InventoryClickType is genuinely absent from 26.1.2; ViaPlugin must report UNSUPPORTED and not enable/patch the plugin. Marker must never print on 26.1.2."
+                    },
+                    {
+                        "name":  "legacy-api",
+                        "pluginName":  "ViaProbeLegacyApi",
+                        "jar":  "test-fixtures/plugins-built/legacy-api.jar",
+                        "sha256":  "a86bf16967929c1f3c2bc1f323224935b286c1b4f2021d7ffeb4c388f4b2cc5a",
+                        "sizeBytes":  1704,
+                        "mainClass":  "viaprobe.legacyapi.LegacyApiPlugin",
+                        "pluginApiVersion":  "1.21",
+                        "marker":  "[VIAPLUGIN-PROBE] legacy-api=ok",
+                        "compileRelease":  21,
+                        "bytecodeMajorVersion":  65,
+                        "sourceServerVersion":  "1.21.11",
+                        "sourceServerJar":  {
+                                                "path":  ".cache/paper-bootstrap-1.21.11/versions/1.21.11/paper-1.21.11.jar",
+                                                "sha256":  "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a"
+                                            },
+                        "paperApiJars":  [
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/io/papermc/paper/paper-api/1.21.11-R0.1-SNAPSHOT/paper-api-1.21.11-R0.1-SNAPSHOT.jar",
+                                                 "sha256":  "c577b181c11a8674310e56c92a91e31c010b7f04c9bd10b91c3be18374401070"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+                                                 "sha256":  "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+                                                 "sha256":  "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+                                                 "sha256":  "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar",
+                                                 "sha256":  "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/net/kyori/option/1.1.0/option-1.1.0.jar",
+                                                 "sha256":  "97b69b4b17dfe02217c9131ad342564cbc9aebd04c75eb689639b5f78fd4b11c"
+                                             },
+                                             {
+                                                 "path":  ".cache/paper-bootstrap-1.21.11/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+                                                 "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                                             }
+                                         ],
+                        "reobfuscated":  true,
+                        "reobfMapping":  {
+                                             "tool":  "tools/fixtures/ReobfTool.java",
+                                             "tinyVersion":  "2",
+                                             "namespaces":  "mojang -\u003e spigot",
+                                             "path":  ".cache/paper-bootstrap-1.21.11/META-INF/mappings/reobf.tiny",
+                                             "sha256":  "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+                                             "summary":  "ReobfTool: legacy-api.dev.jar -\u003e legacy-api.jar mappedClasses=7732 mappedMethodKeys=48886 mappedFieldKeys=31939 classesRemapped=1 classRefsChanged=0 methodRefsChanged=0 fieldRefsChanged=0 resourcesCopied=1"
+                                         },
+                        "classes":  [
+                                        "viaprobe/legacyapi/LegacyApiPlugin.class"
+                                    ],
+                        "verifiedRefs":  [
+                                             "org/bukkit/Bukkit.getBukkitVersion:()Ljava/lang/String;",
+                                             "java/lang/String.split:(Ljava/lang/String;I)[Ljava/lang/String;"
+                                         ],
+                        "forbiddenRefsAbsent":  [
+                                                    "net/minecraft/",
+                                                    "net.minecraft.",
+                                                    "org/bukkit/craftbukkit",
+                                                    "v1_21_R",
+                                                    "NBTTagCompound",
+                                                    "InventoryClickType"
+                                                ],
+                        "nativeBehavior":  "Paper 1.21.11: pure Bukkit API plugin with api-version 1.21 logs ok marker. Paper 26.1.2: expected to load and log ok marker unmodified (legacy api-version is accepted, no NMS used).",
+                        "viaPluginExpectation":  "UNCHANGED/COMPATIBLE: no legacy NMS/CraftBukkit references (reobf changes 0 references); bytecode must not be modified; plugin logs ok marker."
+                    }
+                ]
+}

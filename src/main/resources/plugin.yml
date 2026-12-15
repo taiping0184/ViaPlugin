@@ -1,0 +1,24 @@
+name: ViaPlugin
+version: '${version}'
+main: viaplugin.paper.ViaPluginPlugin
+api-version: '26.1'
+description: Cross-version plugin bytecode compatibility engine for Paper 26.1.2
+authors: [ViaPlugin]
+
+commands:
+  viaplugin:
+    description: ViaPlugin compatibility engine administration
+    usage: /viaplugin help
+    aliases: [vp]
+    permission: viaplugin.command
+
+permissions:
+  viaplugin.command:
+    description: Allows using /viaplugin commands
+    default: op
+  viaplugin.admin:
+    description: Allows changing ViaPlugin settings and cached state
+    default: op
+  viaplugin.scan:
+    description: Allows scanning plugins
+    default: op

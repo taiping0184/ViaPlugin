@@ -1,0 +1,703 @@
+{
+  "dataVersion": "vpm-3",
+  "formatVersion": 3,
+  "rulesetVersion": "1",
+  "targetServer": "26.1.2",
+  "targetBuild": "26.1.2-74-e4e17fc",
+  "targetRuntimeMapping": "mojang-unversioned",
+  "target": {
+    "resource": "target-index.bin.gz",
+    "sha256": "982fb2e01056b49a931864b8272df6d9d67c178f997e5635548ee249a0f62db6",
+    "classes": 12729,
+    "methods": 116066,
+    "fields": 61108,
+    "serverFile": "paper-26.1.2.jar",
+    "serverSha256": "bfdb3db598e2d9b066f65e7e1a3be1acc8b11b3fa38360593375e8dd1d060dac",
+    "apiFile": "paper-api-26.1.2.build.74-stable.jar",
+    "apiSha256": "66d38ebfcc4fde9241d925f5cf78b68cf39d93ecb9c99c263961ba7485a3c3bf",
+    "license": "Paper server/API jars are not redistributed; see THIRD_PARTY_NOTICES.md"
+  },
+  "sources": [
+    {
+      "version": "1.21.8",
+      "resource": "source-1.21.8.bin.gz",
+      "sha256": "79b695b4a677f1dd6b27b8625ad11e84f7f4d3ecf09c66c1d5e40126835286ed",
+      "classes": 7332,
+      "renamedClasses": 5044,
+      "methods": 46221,
+      "fields": 30182,
+      "hierarchy": 9465,
+      "ambiguousMemberKeys": 0,
+      "craftBukkitToken": "v1_21_R5",
+      "mappingKind": "spigot-reobf-tiny",
+      "namingSystem": "MOJANG_CLASS_NAMES_SPIGOT_MEMBERS",
+      "apiVersion": "1.21.8-R0.1-SNAPSHOT",
+      "javaRequirement": 21,
+      "serverJar": "paper-1.21.8.jar",
+      "serverSha256": "c64fb7dbc95cd15aa0b7460a5b1e117eef5ee91c4e6fa7a8f1fe6487b6c31507",
+      "reobfSha256": "1c1c48c2f6e8e7ab9b8ca0bc4e4644a76a1fe48ec57629e2bbd57f8eb38760f1",
+      "license": "reobf.tiny-derived mapping data: GPL-3.0 provenance; separate data pack",
+      "coverage": {
+        "renamedClassesWithTarget": 4506,
+        "renamedClassesMissingTarget": 538,
+        "methodsResolved": 34867,
+        "methodsMissingTarget": 6648,
+        "methodsOwnerClassMissing": 4706,
+        "fieldsResolved": 26565,
+        "fieldsMissingTarget": 1264,
+        "fieldsOwnerClassMissing": 2353
+      }
+    },
+    {
+      "version": "1.21.9",
+      "resource": "source-1.21.9.bin.gz",
+      "sha256": "8eca92f96fcbec2ef2e67335c9df3a37a15bf9e03be123cbd6aa653cd7bb4bc8",
+      "classes": 7555,
+      "renamedClasses": 5120,
+      "methods": 47800,
+      "fields": 31113,
+      "hierarchy": 9736,
+      "ambiguousMemberKeys": 0,
+      "craftBukkitToken": "v1_21_R6",
+      "mappingKind": "spigot-reobf-tiny",
+      "namingSystem": "MOJANG_CLASS_NAMES_SPIGOT_MEMBERS",
+      "apiVersion": "1.21.9-R0.1-SNAPSHOT",
+      "javaRequirement": 21,
+      "serverJar": "paper-1.21.9.jar",
+      "serverSha256": "6c78b633ba0bed3bac5504c41f50aeb1a78ee138f2e5e9b5985b08eda0cbeeff",
+      "reobfSha256": "b356c8e85db159185ef9d3b05267c4ed45278b3e77f2c9625b34a734e7b3a004",
+      "license": "reobf.tiny-derived mapping data: GPL-3.0 provenance; separate data pack",
+      "coverage": {
+        "renamedClassesWithTarget": 4611,
+        "renamedClassesMissingTarget": 509,
+        "methodsResolved": 36993,
+        "methodsMissingTarget": 6345,
+        "methodsOwnerClassMissing": 4462,
+        "fieldsResolved": 27785,
+        "fieldsMissingTarget": 1119,
+        "fieldsOwnerClassMissing": 2209
+      }
+    },
+    {
+      "version": "1.21.10",
+      "resource": "source-1.21.10.bin.gz",
+      "sha256": "04639229196ae8f18b370606632ff6fad958bf67cbab4b1c2e9747e3efa817a6",
+      "classes": 7555,
+      "renamedClasses": 5120,
+      "methods": 47801,
+      "fields": 31118,
+      "hierarchy": 9737,
+      "ambiguousMemberKeys": 0,
+      "craftBukkitToken": "v1_21_R6",
+      "mappingKind": "spigot-reobf-tiny",
+      "namingSystem": "MOJANG_CLASS_NAMES_SPIGOT_MEMBERS",
+      "apiVersion": "1.21.10-R0.1-SNAPSHOT",
+      "javaRequirement": 21,
+      "serverJar": "paper-1.21.10.jar",
+      "serverSha256": "8163aae3da901af7c4bf910cd8f27f5b28f02f2a7a572122f70f34c941f09cea",
+      "reobfSha256": "dd77cbbc155d5abe33b4ad3af9dbe78d093fe3bf3c7e034bcecc4719f2a133b4",
+      "license": "reobf.tiny-derived mapping data: GPL-3.0 provenance; separate data pack",
+      "coverage": {
+        "renamedClassesWithTarget": 4613,
+        "renamedClassesMissingTarget": 507,
+        "methodsResolved": 37022,
+        "methodsMissingTarget": 6317,
+        "methodsOwnerClassMissing": 4462,
+        "fieldsResolved": 27790,
+        "fieldsMissingTarget": 1119,
+        "fieldsOwnerClassMissing": 2209
+      }
+    },
+    {
+      "version": "1.21.11",
+      "resource": "source-1.21.11.bin.gz",
+      "sha256": "e3df22272fb700eb3446404572e39c08f5ab239236f8d06c1d308e98fe098107",
+      "classes": 7732,
+      "renamedClasses": 5165,
+      "methods": 48886,
+      "fields": 31939,
+      "hierarchy": 9983,
+      "ambiguousMemberKeys": 0,
+      "craftBukkitToken": "v1_21_R7",
+      "mappingKind": "spigot-reobf-tiny",
+      "namingSystem": "MOJANG_CLASS_NAMES_SPIGOT_MEMBERS",
+      "apiVersion": "1.21.11-R0.1-SNAPSHOT",
+      "javaRequirement": 21,
+      "serverJar": "paper-1.21.11.jar",
+      "serverSha256": "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a",
+      "reobfSha256": "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+      "license": "reobf.tiny-derived mapping data: GPL-3.0 provenance; separate data pack",
+      "coverage": {
+        "renamedClassesWithTarget": 5072,
+        "renamedClassesMissingTarget": 93,
+        "methodsResolved": 42733,
+        "methodsMissingTarget": 5733,
+        "methodsOwnerClassMissing": 420,
+        "fieldsResolved": 30963,
+        "fieldsMissingTarget": 645,
+        "fieldsOwnerClassMissing": 331
+      }
+    }
+  ],
+  "counts": {
+    "targetClasses": 12729,
+    "sourceVersions": 4,
+    "source1_21_8Classes": 7332,
+    "source1_21_8Methods": 46221,
+    "source1_21_8Fields": 30182,
+    "source1_21_8Hierarchy": 9465,
+    "source1_21_8MissingClasses": 538,
+    "source1_21_8MissingMethods": 6648,
+    "source1_21_8MissingFields": 1264,
+    "source1_21_8OwnerMissingMethods": 4706,
+    "source1_21_8OwnerMissingFields": 2353,
+    "source1_21_9Classes": 7555,
+    "source1_21_9Methods": 47800,
+    "source1_21_9Fields": 31113,
+    "source1_21_9Hierarchy": 9736,
+    "source1_21_9MissingClasses": 509,
+    "source1_21_9MissingMethods": 6345,
+    "source1_21_9MissingFields": 1119,
+    "source1_21_9OwnerMissingMethods": 4462,
+    "source1_21_9OwnerMissingFields": 2209,
+    "source1_21_10Classes": 7555,
+    "source1_21_10Methods": 47801,
+    "source1_21_10Fields": 31118,
+    "source1_21_10Hierarchy": 9737,
+    "source1_21_10MissingClasses": 507,
+    "source1_21_10MissingMethods": 6317,
+    "source1_21_10MissingFields": 1119,
+    "source1_21_10OwnerMissingMethods": 4462,
+    "source1_21_10OwnerMissingFields": 2209,
+    "source1_21_11Classes": 7732,
+    "source1_21_11Methods": 48886,
+    "source1_21_11Fields": 31939,
+    "source1_21_11Hierarchy": 9983,
+    "source1_21_11MissingClasses": 93,
+    "source1_21_11MissingMethods": 5733,
+    "source1_21_11MissingFields": 645,
+    "source1_21_11OwnerMissingMethods": 420,
+    "source1_21_11OwnerMissingFields": 331,
+    "conflictCount": 8980
+  },
+  "conflicts": {
+    "resource": "conflicts.json",
+    "sha256": "72a1322d6e1a403d48f1849869f5a45686d7c31bd2857c838e5bf1bcb583cc43",
+    "count": 8980,
+    "byKind": {
+      "CLASS_TARGET_CONFLICT": 70,
+      "MEMBER_TARGET_CONFLICT": 8910
+    }
+  },
+  "inputs": [
+    {
+      "role": "target-server",
+      "file": "paper-26.1.2.jar",
+      "sha256": "bfdb3db598e2d9b066f65e7e1a3be1acc8b11b3fa38360593375e8dd1d060dac"
+    },
+    {
+      "role": "target-api",
+      "file": "paper-api-26.1.2.build.74-stable.jar",
+      "sha256": "66d38ebfcc4fde9241d925f5cf78b68cf39d93ecb9c99c263961ba7485a3c3bf"
+    },
+    {
+      "role": "target-library:ca/spottedleaf/concurrentutil/0.0.10/concurrentutil-0.0.10.jar",
+      "file": "concurrentutil-0.0.10.jar",
+      "sha256": "379b7b6d943917a11762e8a9a40e3bf489315745612805e6fcff016d1a695e49"
+    },
+    {
+      "role": "target-library:com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+      "file": "gson-2.13.2.jar",
+      "sha256": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0"
+    },
+    {
+      "role": "target-library:com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar",
+      "file": "guava-33.5.0-jre.jar",
+      "sha256": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7"
+    },
+    {
+      "role": "target-library:com/mojang/authlib/7.0.63/authlib-7.0.63.jar",
+      "file": "authlib-7.0.63.jar",
+      "sha256": "44de93d9df077fa1d4829ada260efe9d126476b9b7abdfba30cfbb5db145cb2f"
+    },
+    {
+      "role": "target-library:com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar",
+      "file": "brigadier-1.3.10.jar",
+      "sha256": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75"
+    },
+    {
+      "role": "target-library:com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar",
+      "file": "datafixerupper-9.0.19.jar",
+      "sha256": "9653a39cf5c4853cc98628d902dcb23ffeb2755122ecc563bde38c8f60c0b61e"
+    },
+    {
+      "role": "target-library:io/leangen/geantyref/geantyref/1.3.16/geantyref-1.3.16.jar",
+      "file": "geantyref-1.3.16.jar",
+      "sha256": "7f1d591092d5142b6aaa7cf59f94c4c74d57dbeef03b2f8262949f8f36bac6e3"
+    },
+    {
+      "role": "target-library:io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar",
+      "file": "netty-buffer-4.2.7.Final.jar",
+      "sha256": "b81613c8ed22b1cc39eccf2a28bd0c1d4561fb2e5e542061617ef4ce1d228bf5"
+    },
+    {
+      "role": "target-library:io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar",
+      "file": "netty-codec-base-4.2.7.Final.jar",
+      "sha256": "6360415b7c87160afcde5e7d4946c35539b9f043e8166c91a7fff95cc6067d9f"
+    },
+    {
+      "role": "target-library:io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar",
+      "file": "netty-common-4.2.7.Final.jar",
+      "sha256": "2345bc0ed5843fa57aa49eba67529485c3a1d420fcf0429324c8220c7a80e9a6"
+    },
+    {
+      "role": "target-library:io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar",
+      "file": "netty-transport-4.2.7.Final.jar",
+      "sha256": "aadc6fb05c14fb789368ca3f854721549c72f6c0d81798bbccf9de1bb716892b"
+    },
+    {
+      "role": "target-library:it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
+      "file": "fastutil-8.5.18.jar",
+      "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+    },
+    {
+      "role": "target-library:me/lucko/spark-paper/1.10.152/spark-paper-1.10.152.jar",
+      "file": "spark-paper-1.10.152.jar",
+      "sha256": "e440e9d75fa50f456e10959f9ebc0962b3bf5da9ef10f784a4ca3f98612b018b"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-api/4.26.1/adventure-api-4.26.1.jar",
+      "file": "adventure-api-4.26.1.jar",
+      "sha256": "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-key/4.26.1/adventure-key-4.26.1.jar",
+      "file": "adventure-key-4.26.1.jar",
+      "sha256": "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-logger-slf4j/4.26.1/adventure-text-logger-slf4j-4.26.1.jar",
+      "file": "adventure-text-logger-slf4j-4.26.1.jar",
+      "sha256": "009a99518d9b4f0ec54665f209724813bf98a2c1ff020aeabcf34a3699fd1dfa"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-minimessage/4.26.1/adventure-text-minimessage-4.26.1.jar",
+      "file": "adventure-text-minimessage-4.26.1.jar",
+      "sha256": "1d43451e9af473252dc8af3e8084238d5ce68ad43af0e3b7383eb3d4b63fff9f"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-serializer-gson/4.26.1/adventure-text-serializer-gson-4.26.1.jar",
+      "file": "adventure-text-serializer-gson-4.26.1.jar",
+      "sha256": "e4a908dedc4acb4305083d916d362ddc2b21ecf452d577a0be665280bddae9fc"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-serializer-json/4.26.1/adventure-text-serializer-json-4.26.1.jar",
+      "file": "adventure-text-serializer-json-4.26.1.jar",
+      "sha256": "55c64b4333d5d2968a0125b8f29dae7cfba15392d5f99f78dbaea711cb0d4dc2"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-serializer-legacy/4.26.1/adventure-text-serializer-legacy-4.26.1.jar",
+      "file": "adventure-text-serializer-legacy-4.26.1.jar",
+      "sha256": "721107bc213572454df1bfbe438dba630e30457550c750b7a154b35dc3264aa8"
+    },
+    {
+      "role": "target-library:net/kyori/adventure-text-serializer-plain/4.26.1/adventure-text-serializer-plain-4.26.1.jar",
+      "file": "adventure-text-serializer-plain-4.26.1.jar",
+      "sha256": "39b9bfe5790f645605ff5464382c0e062476f48f9bfb2548801f275f12faf405"
+    },
+    {
+      "role": "target-library:net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar",
+      "file": "examination-api-1.3.0.jar",
+      "sha256": "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492"
+    },
+    {
+      "role": "target-library:net/minecrell/terminalconsoleappender/1.3.0/terminalconsoleappender-1.3.0.jar",
+      "file": "terminalconsoleappender-1.3.0.jar",
+      "sha256": "1afea1bca095068f7f4483f061feed94753be34233ddb0df9ec380fc14d5a985"
+    },
+    {
+      "role": "target-library:net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+      "file": "jopt-simple-5.0.4.jar",
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "role": "target-library:org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar",
+      "file": "commons-lang3-3.19.0.jar",
+      "sha256": "32733ab4bc90b45b63eb72677d886961003fd4ed113e07b1028f9877cb2ac735"
+    },
+    {
+      "role": "target-library:org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar",
+      "file": "log4j-core-2.25.2.jar",
+      "sha256": "e50db7701430ff907981850ef527a41d51a53dd0017f53a0860afcbab8570277"
+    },
+    {
+      "role": "target-library:org/apache/maven/resolver/maven-resolver-api/1.9.18/maven-resolver-api-1.9.18.jar",
+      "file": "maven-resolver-api-1.9.18.jar",
+      "sha256": "ebfb9e1dfeea3c2017905184581e007874b4eaac9d28bfffcfe5133d70ac6339"
+    },
+    {
+      "role": "target-library:org/jline/jline-reader/3.20.0/jline-reader-3.20.0.jar",
+      "file": "jline-reader-3.20.0.jar",
+      "sha256": "acd1c94d1e228aa7b7962f69b21ed3a9fd828eb3a63e4baf9086954e626af1f0"
+    },
+    {
+      "role": "target-library:org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar",
+      "file": "asm-commons-9.9.1.jar",
+      "sha256": "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88"
+    },
+    {
+      "role": "target-library:org/ow2/asm/asm/9.9.1/asm-9.9.1.jar",
+      "file": "asm-9.9.1.jar",
+      "sha256": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd"
+    },
+    {
+      "role": "target-library:org/spongepowered/configurate-core/4.2.0/configurate-core-4.2.0.jar",
+      "file": "configurate-core-4.2.0.jar",
+      "sha256": "06c1e9f7789a189af0c0156ebe9f469da7cc674233f43e8133c83131edd9f7e0"
+    },
+    {
+      "role": "target-library:org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar",
+      "file": "snakeyaml-2.2.jar",
+      "sha256": "1467931448a0817696ae2805b7b8b20bfb082652bf9c4efaed528930dc49389b"
+    },
+    {
+      "role": "source-1.21.8-server",
+      "file": "paper-1.21.8.jar",
+      "sha256": "c64fb7dbc95cd15aa0b7460a5b1e117eef5ee91c4e6fa7a8f1fe6487b6c31507"
+    },
+    {
+      "role": "source-1.21.8-reobf",
+      "file": "reobf.tiny",
+      "sha256": "1c1c48c2f6e8e7ab9b8ca0bc4e4644a76a1fe48ec57629e2bbd57f8eb38760f1"
+    },
+    {
+      "role": "source-1.21.9-server",
+      "file": "paper-1.21.9.jar",
+      "sha256": "6c78b633ba0bed3bac5504c41f50aeb1a78ee138f2e5e9b5985b08eda0cbeeff"
+    },
+    {
+      "role": "source-1.21.9-reobf",
+      "file": "reobf.tiny",
+      "sha256": "b356c8e85db159185ef9d3b05267c4ed45278b3e77f2c9625b34a734e7b3a004"
+    },
+    {
+      "role": "source-1.21.10-server",
+      "file": "paper-1.21.10.jar",
+      "sha256": "8163aae3da901af7c4bf910cd8f27f5b28f02f2a7a572122f70f34c941f09cea"
+    },
+    {
+      "role": "source-1.21.10-reobf",
+      "file": "reobf.tiny",
+      "sha256": "dd77cbbc155d5abe33b4ad3af9dbe78d093fe3bf3c7e034bcecc4719f2a133b4"
+    },
+    {
+      "role": "source-1.21.11-server",
+      "file": "paper-1.21.11.jar",
+      "sha256": "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a"
+    },
+    {
+      "role": "source-1.21.11-reobf",
+      "file": "reobf.tiny",
+      "sha256": "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee"
+    }
+  ],
+  "provenance": {
+    "resources": [
+      {
+        "role": "target-server",
+        "file": "paper-26.1.2.jar",
+        "size": 28865701,
+        "sha256": "bfdb3db598e2d9b066f65e7e1a3be1acc8b11b3fa38360593375e8dd1d060dac",
+        "license": "Paper server jar (not redistributed)"
+      },
+      {
+        "role": "target-api",
+        "file": "paper-api-26.1.2.build.74-stable.jar",
+        "size": 2841287,
+        "sha256": "66d38ebfcc4fde9241d925f5cf78b68cf39d93ecb9c99c263961ba7485a3c3bf",
+        "license": "Paper API jar (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "concurrentutil-0.0.10.jar",
+        "size": 545211,
+        "sha256": "379b7b6d943917a11762e8a9a40e3bf489315745612805e6fcff016d1a695e49",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "gson-2.13.2.jar",
+        "size": 289901,
+        "sha256": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "guava-33.5.0-jre.jar",
+        "size": 3017283,
+        "sha256": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "authlib-7.0.63.jar",
+        "size": 115699,
+        "sha256": "44de93d9df077fa1d4829ada260efe9d126476b9b7abdfba30cfbb5db145cb2f",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "brigadier-1.3.10.jar",
+        "size": 80082,
+        "sha256": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "datafixerupper-9.0.19.jar",
+        "size": 731440,
+        "sha256": "9653a39cf5c4853cc98628d902dcb23ffeb2755122ecc563bde38c8f60c0b61e",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "geantyref-1.3.16.jar",
+        "size": 71272,
+        "sha256": "7f1d591092d5142b6aaa7cf59f94c4c74d57dbeef03b2f8262949f8f36bac6e3",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "netty-buffer-4.2.7.Final.jar",
+        "size": 373323,
+        "sha256": "b81613c8ed22b1cc39eccf2a28bd0c1d4561fb2e5e542061617ef4ce1d228bf5",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "netty-codec-base-4.2.7.Final.jar",
+        "size": 152980,
+        "sha256": "6360415b7c87160afcde5e7d4946c35539b9f043e8166c91a7fff95cc6067d9f",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "netty-common-4.2.7.Final.jar",
+        "size": 789111,
+        "sha256": "2345bc0ed5843fa57aa49eba67529485c3a1d420fcf0429324c8220c7a80e9a6",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "netty-transport-4.2.7.Final.jar",
+        "size": 562559,
+        "sha256": "aadc6fb05c14fb789368ca3f854721549c72f6c0d81798bbccf9de1bb716892b",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "fastutil-8.5.18.jar",
+        "size": 23965563,
+        "sha256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "spark-paper-1.10.152.jar",
+        "size": 3010987,
+        "sha256": "e440e9d75fa50f456e10959f9ebc0962b3bf5da9ef10f784a4ca3f98612b018b",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-api-4.26.1.jar",
+        "size": 454911,
+        "sha256": "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-key-4.26.1.jar",
+        "size": 11368,
+        "sha256": "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-logger-slf4j-4.26.1.jar",
+        "size": 19939,
+        "sha256": "009a99518d9b4f0ec54665f209724813bf98a2c1ff020aeabcf34a3699fd1dfa",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-minimessage-4.26.1.jar",
+        "size": 193786,
+        "sha256": "1d43451e9af473252dc8af3e8084238d5ce68ad43af0e3b7383eb3d4b63fff9f",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-serializer-gson-4.26.1.jar",
+        "size": 66479,
+        "sha256": "e4a908dedc4acb4305083d916d362ddc2b21ecf452d577a0be665280bddae9fc",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-serializer-json-4.26.1.jar",
+        "size": 17034,
+        "sha256": "55c64b4333d5d2968a0125b8f29dae7cfba15392d5f99f78dbaea711cb0d4dc2",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-serializer-legacy-4.26.1.jar",
+        "size": 29940,
+        "sha256": "721107bc213572454df1bfbe438dba630e30457550c750b7a154b35dc3264aa8",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "adventure-text-serializer-plain-4.26.1.jar",
+        "size": 13032,
+        "sha256": "39b9bfe5790f645605ff5464382c0e062476f48f9bfb2548801f275f12faf405",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "examination-api-1.3.0.jar",
+        "size": 23446,
+        "sha256": "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "terminalconsoleappender-1.3.0.jar",
+        "size": 16949,
+        "sha256": "1afea1bca095068f7f4483f061feed94753be34233ddb0df9ec380fc14d5a985",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "jopt-simple-5.0.4.jar",
+        "size": 78146,
+        "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "commons-lang3-3.19.0.jar",
+        "size": 709075,
+        "sha256": "32733ab4bc90b45b63eb72677d886961003fd4ed113e07b1028f9877cb2ac735",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "log4j-core-2.25.2.jar",
+        "size": 2018265,
+        "sha256": "e50db7701430ff907981850ef527a41d51a53dd0017f53a0860afcbab8570277",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "maven-resolver-api-1.9.18.jar",
+        "size": 157111,
+        "sha256": "ebfb9e1dfeea3c2017905184581e007874b4eaac9d28bfffcfe5133d70ac6339",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "jline-reader-3.20.0.jar",
+        "size": 171052,
+        "sha256": "acd1c94d1e228aa7b7962f69b21ed3a9fd828eb3a63e4baf9086954e626af1f0",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "asm-commons-9.9.1.jar",
+        "size": 75010,
+        "sha256": "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "asm-9.9.1.jar",
+        "size": 126252,
+        "sha256": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "configurate-core-4.2.0.jar",
+        "size": 364528,
+        "sha256": "06c1e9f7789a189af0c0156ebe9f469da7cc674233f43e8133c83131edd9f7e0",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "target-library",
+        "file": "snakeyaml-2.2.jar",
+        "size": 334352,
+        "sha256": "1467931448a0817696ae2805b7b8b20bfb082652bf9c4efaed528930dc49389b",
+        "license": "Paper dependency jar used for hierarchy closure (not redistributed)"
+      },
+      {
+        "role": "source-1.21.8-server",
+        "file": "paper-1.21.8.jar",
+        "size": 28338816,
+        "sha256": "c64fb7dbc95cd15aa0b7460a5b1e117eef5ee91c4e6fa7a8f1fe6487b6c31507",
+        "license": "Paper server jar (not redistributed)"
+      },
+      {
+        "role": "source-1.21.8-reobf",
+        "file": "reobf.tiny",
+        "size": 6331397,
+        "sha256": "1c1c48c2f6e8e7ab9b8ca0bc4e4644a76a1fe48ec57629e2bbd57f8eb38760f1",
+        "license": "reobf.tiny (GPL-3.0-provenance mapping input; not Apache-2.0)"
+      },
+      {
+        "role": "source-1.21.9-server",
+        "file": "paper-1.21.9.jar",
+        "size": 29032246,
+        "sha256": "6c78b633ba0bed3bac5504c41f50aeb1a78ee138f2e5e9b5985b08eda0cbeeff",
+        "license": "Paper server jar (not redistributed)"
+      },
+      {
+        "role": "source-1.21.9-reobf",
+        "file": "reobf.tiny",
+        "size": 6553498,
+        "sha256": "b356c8e85db159185ef9d3b05267c4ed45278b3e77f2c9625b34a734e7b3a004",
+        "license": "reobf.tiny (GPL-3.0-provenance mapping input; not Apache-2.0)"
+      },
+      {
+        "role": "source-1.21.10-server",
+        "file": "paper-1.21.10.jar",
+        "size": 29032820,
+        "sha256": "8163aae3da901af7c4bf910cd8f27f5b28f02f2a7a572122f70f34c941f09cea",
+        "license": "Paper server jar (not redistributed)"
+      },
+      {
+        "role": "source-1.21.10-reobf",
+        "file": "reobf.tiny",
+        "size": 6553708,
+        "sha256": "dd77cbbc155d5abe33b4ad3af9dbe78d093fe3bf3c7e034bcecc4719f2a133b4",
+        "license": "reobf.tiny (GPL-3.0-provenance mapping input; not Apache-2.0)"
+      },
+      {
+        "role": "source-1.21.11-server",
+        "file": "paper-1.21.11.jar",
+        "size": 29561297,
+        "sha256": "266aa45b40bb0d27f10d22a148f878bb0b6f3ed7789dbc1a55fb849abe41bd3a",
+        "license": "Paper server jar (not redistributed)"
+      },
+      {
+        "role": "source-1.21.11-reobf",
+        "file": "reobf.tiny",
+        "size": 6712198,
+        "sha256": "5028247881868f33795961b8387bb1b13c018b83e4523a77c8a8d8efcd8f6fee",
+        "license": "reobf.tiny (GPL-3.0-provenance mapping input; not Apache-2.0)"
+      }
+    ],
+    "note": "No timestamp is embedded so identical inputs/tools/config produce identical bytes. Fetch timestamps are kept in the local resource cache manifest."
+  }
+}
